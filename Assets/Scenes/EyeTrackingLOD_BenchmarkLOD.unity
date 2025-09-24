@@ -383,7 +383,7 @@ MonoBehaviour:
   gazeOrigin: {fileID: 561913219}
   headOrigin: {fileID: 1771961798}
   gazeDirection: {x: 0, y: 0, z: 0}
-  simulatedGaze: 1
+  simulatedGaze: 0
   k: 0.087
   highDetailThreshold: 0.5
   mediumDetailThreshold: 0.3
@@ -651,7 +651,7 @@ MonoBehaviour:
   gazeOrigin: {fileID: 561913219}
   headOrigin: {fileID: 1771961798}
   gazeDirection: {x: 0, y: 0, z: 0}
-  simulatedGaze: 1
+  simulatedGaze: 0
   k: 0.087
   highDetailThreshold: 0.5
   mediumDetailThreshold: 0.3
@@ -919,7 +919,7 @@ MonoBehaviour:
   gazeOrigin: {fileID: 561913219}
   headOrigin: {fileID: 1771961798}
   gazeDirection: {x: 0, y: 0, z: 0}
-  simulatedGaze: 1
+  simulatedGaze: 0
   k: 0.087
   highDetailThreshold: 0.5
   mediumDetailThreshold: 0.3
@@ -1187,7 +1187,7 @@ MonoBehaviour:
   gazeOrigin: {fileID: 561913219}
   headOrigin: {fileID: 1771961798}
   gazeDirection: {x: 0, y: 0, z: 0}
-  simulatedGaze: 1
+  simulatedGaze: 0
   k: 0.087
   highDetailThreshold: 0.5
   mediumDetailThreshold: 0.3
@@ -1455,7 +1455,7 @@ MonoBehaviour:
   gazeOrigin: {fileID: 561913219}
   headOrigin: {fileID: 1771961798}
   gazeDirection: {x: 0, y: 0, z: 0}
-  simulatedGaze: 1
+  simulatedGaze: 0
   k: 0.087
   highDetailThreshold: 0.5
   mediumDetailThreshold: 0.3
@@ -1723,7 +1723,7 @@ MonoBehaviour:
   gazeOrigin: {fileID: 561913219}
   headOrigin: {fileID: 1771961798}
   gazeDirection: {x: 0, y: 0, z: 0}
-  simulatedGaze: 1
+  simulatedGaze: 0
   k: 0.087
   highDetailThreshold: 0.5
   mediumDetailThreshold: 0.3
@@ -1991,7 +1991,7 @@ MonoBehaviour:
   gazeOrigin: {fileID: 561913219}
   headOrigin: {fileID: 1771961798}
   gazeDirection: {x: 0, y: 0, z: 0}
-  simulatedGaze: 1
+  simulatedGaze: 0
   k: 0.087
   highDetailThreshold: 0.5
   mediumDetailThreshold: 0.3
@@ -2259,7 +2259,7 @@ MonoBehaviour:
   gazeOrigin: {fileID: 561913219}
   headOrigin: {fileID: 1771961798}
   gazeDirection: {x: 0, y: 0, z: 0}
-  simulatedGaze: 1
+  simulatedGaze: 0
   k: 0.087
   highDetailThreshold: 0.5
   mediumDetailThreshold: 0.3
@@ -2527,7 +2527,7 @@ MonoBehaviour:
   gazeOrigin: {fileID: 561913219}
   headOrigin: {fileID: 1771961798}
   gazeDirection: {x: 0, y: 0, z: 0}
-  simulatedGaze: 1
+  simulatedGaze: 0
   k: 0.087
   highDetailThreshold: 0.5
   mediumDetailThreshold: 0.3
@@ -2795,7 +2795,7 @@ MonoBehaviour:
   gazeOrigin: {fileID: 561913219}
   headOrigin: {fileID: 1771961798}
   gazeDirection: {x: 0, y: 0, z: 0}
-  simulatedGaze: 1
+  simulatedGaze: 0
   k: 0.087
   highDetailThreshold: 0.5
   mediumDetailThreshold: 0.3
@@ -3063,7 +3063,7 @@ MonoBehaviour:
   gazeOrigin: {fileID: 561913219}
   headOrigin: {fileID: 1771961798}
   gazeDirection: {x: 0, y: 0, z: 0}
-  simulatedGaze: 1
+  simulatedGaze: 0
   k: 0.087
   highDetailThreshold: 0.5
   mediumDetailThreshold: 0.3
@@ -3331,7 +3331,7 @@ MonoBehaviour:
   gazeOrigin: {fileID: 561913219}
   headOrigin: {fileID: 1771961798}
   gazeDirection: {x: 0, y: 0, z: 0}
-  simulatedGaze: 1
+  simulatedGaze: 0
   k: 0.087
   highDetailThreshold: 0.5
   mediumDetailThreshold: 0.3
@@ -3599,7 +3599,7 @@ MonoBehaviour:
   gazeOrigin: {fileID: 561913219}
   headOrigin: {fileID: 1771961798}
   gazeDirection: {x: 0, y: 0, z: 0}
-  simulatedGaze: 1
+  simulatedGaze: 0
   k: 0.087
   highDetailThreshold: 0.5
   mediumDetailThreshold: 0.3
@@ -3867,7 +3867,7 @@ MonoBehaviour:
   gazeOrigin: {fileID: 561913219}
   headOrigin: {fileID: 1771961798}
   gazeDirection: {x: 0, y: 0, z: 0}
-  simulatedGaze: 1
+  simulatedGaze: 0
   k: 0.087
   highDetailThreshold: 0.5
   mediumDetailThreshold: 0.3
@@ -4135,7 +4135,7 @@ MonoBehaviour:
   gazeOrigin: {fileID: 561913219}
   headOrigin: {fileID: 1771961798}
   gazeDirection: {x: 0, y: 0, z: 0}
-  simulatedGaze: 1
+  simulatedGaze: 0
   k: 0.087
   highDetailThreshold: 0.5
   mediumDetailThreshold: 0.3
@@ -4403,7 +4403,7 @@ MonoBehaviour:
   gazeOrigin: {fileID: 561913219}
   headOrigin: {fileID: 1771961798}
   gazeDirection: {x: 0, y: 0, z: 0}
-  simulatedGaze: 1
+  simulatedGaze: 0
   k: 0.087
   highDetailThreshold: 0.5
   mediumDetailThreshold: 0.3
@@ -4671,7 +4671,7 @@ MonoBehaviour:
   gazeOrigin: {fileID: 561913219}
   headOrigin: {fileID: 1771961798}
   gazeDirection: {x: 0, y: 0, z: 0}
-  simulatedGaze: 1
+  simulatedGaze: 0
   k: 0.087
   highDetailThreshold: 0.5
   mediumDetailThreshold: 0.3
@@ -4939,7 +4939,7 @@ MonoBehaviour:
   gazeOrigin: {fileID: 561913219}
   headOrigin: {fileID: 1771961798}
   gazeDirection: {x: 0, y: 0, z: 0}
-  simulatedGaze: 1
+  simulatedGaze: 0
   k: 0.087
   highDetailThreshold: 0.5
   mediumDetailThreshold: 0.3
@@ -5207,7 +5207,7 @@ MonoBehaviour:
   gazeOrigin: {fileID: 561913219}
   headOrigin: {fileID: 1771961798}
   gazeDirection: {x: 0, y: 0, z: 0}
-  simulatedGaze: 1
+  simulatedGaze: 0
   k: 0.087
   highDetailThreshold: 0.5
   mediumDetailThreshold: 0.3
@@ -5475,7 +5475,7 @@ MonoBehaviour:
   gazeOrigin: {fileID: 561913219}
   headOrigin: {fileID: 1771961798}
   gazeDirection: {x: 0, y: 0, z: 0}
-  simulatedGaze: 1
+  simulatedGaze: 0
   k: 0.087
   highDetailThreshold: 0.5
   mediumDetailThreshold: 0.3
@@ -5743,7 +5743,7 @@ MonoBehaviour:
   gazeOrigin: {fileID: 561913219}
   headOrigin: {fileID: 1771961798}
   gazeDirection: {x: 0, y: 0, z: 0}
-  simulatedGaze: 1
+  simulatedGaze: 0
   k: 0.087
   highDetailThreshold: 0.5
   mediumDetailThreshold: 0.3
@@ -6011,7 +6011,7 @@ MonoBehaviour:
   gazeOrigin: {fileID: 561913219}
   headOrigin: {fileID: 1771961798}
   gazeDirection: {x: 0, y: 0, z: 0}
-  simulatedGaze: 1
+  simulatedGaze: 0
   k: 0.087
   highDetailThreshold: 0.5
   mediumDetailThreshold: 0.3
@@ -6279,7 +6279,7 @@ MonoBehaviour:
   gazeOrigin: {fileID: 561913219}
   headOrigin: {fileID: 1771961798}
   gazeDirection: {x: 0, y: 0, z: 0}
-  simulatedGaze: 1
+  simulatedGaze: 0
   k: 0.087
   highDetailThreshold: 0.5
   mediumDetailThreshold: 0.3
@@ -6547,7 +6547,7 @@ MonoBehaviour:
   gazeOrigin: {fileID: 561913219}
   headOrigin: {fileID: 1771961798}
   gazeDirection: {x: 0, y: 0, z: 0}
-  simulatedGaze: 1
+  simulatedGaze: 0
   k: 0.087
   highDetailThreshold: 0.5
   mediumDetailThreshold: 0.3
@@ -6815,7 +6815,7 @@ MonoBehaviour:
   gazeOrigin: {fileID: 561913219}
   headOrigin: {fileID: 1771961798}
   gazeDirection: {x: 0, y: 0, z: 0}
-  simulatedGaze: 1
+  simulatedGaze: 0
   k: 0.087
   highDetailThreshold: 0.5
   mediumDetailThreshold: 0.3
@@ -7204,7 +7204,7 @@ MonoBehaviour:
   gazeOrigin: {fileID: 561913219}
   headOrigin: {fileID: 1771961798}
   gazeDirection: {x: 0, y: 0, z: 0}
-  simulatedGaze: 1
+  simulatedGaze: 0
   k: 0.087
   highDetailThreshold: 0.5
   mediumDetailThreshold: 0.3
@@ -7472,7 +7472,7 @@ MonoBehaviour:
   gazeOrigin: {fileID: 561913219}
   headOrigin: {fileID: 1771961798}
   gazeDirection: {x: 0, y: 0, z: 0}
-  simulatedGaze: 1
+  simulatedGaze: 0
   k: 0.087
   highDetailThreshold: 0.5
   mediumDetailThreshold: 0.3
@@ -7740,7 +7740,7 @@ MonoBehaviour:
   gazeOrigin: {fileID: 561913219}
   headOrigin: {fileID: 1771961798}
   gazeDirection: {x: 0, y: 0, z: 0}
-  simulatedGaze: 1
+  simulatedGaze: 0
   k: 0.087
   highDetailThreshold: 0.5
   mediumDetailThreshold: 0.3
@@ -8008,7 +8008,7 @@ MonoBehaviour:
   gazeOrigin: {fileID: 561913219}
   headOrigin: {fileID: 1771961798}
   gazeDirection: {x: 0, y: 0, z: 0}
-  simulatedGaze: 1
+  simulatedGaze: 0
   k: 0.087
   highDetailThreshold: 0.5
   mediumDetailThreshold: 0.3
@@ -8276,7 +8276,7 @@ MonoBehaviour:
   gazeOrigin: {fileID: 561913219}
   headOrigin: {fileID: 1771961798}
   gazeDirection: {x: 0, y: 0, z: 0}
-  simulatedGaze: 1
+  simulatedGaze: 0
   k: 0.087
   highDetailThreshold: 0.5
   mediumDetailThreshold: 0.3
@@ -8544,7 +8544,7 @@ MonoBehaviour:
   gazeOrigin: {fileID: 561913219}
   headOrigin: {fileID: 1771961798}
   gazeDirection: {x: 0, y: 0, z: 0}
-  simulatedGaze: 1
+  simulatedGaze: 0
   k: 0.087
   highDetailThreshold: 0.5
   mediumDetailThreshold: 0.3
@@ -8812,7 +8812,7 @@ MonoBehaviour:
   gazeOrigin: {fileID: 561913219}
   headOrigin: {fileID: 1771961798}
   gazeDirection: {x: 0, y: 0, z: 0}
-  simulatedGaze: 1
+  simulatedGaze: 0
   k: 0.087
   highDetailThreshold: 0.5
   mediumDetailThreshold: 0.3
@@ -9080,7 +9080,7 @@ MonoBehaviour:
   gazeOrigin: {fileID: 561913219}
   headOrigin: {fileID: 1771961798}
   gazeDirection: {x: 0, y: 0, z: 0}
-  simulatedGaze: 1
+  simulatedGaze: 0
   k: 0.087
   highDetailThreshold: 0.5
   mediumDetailThreshold: 0.3
@@ -9348,7 +9348,7 @@ MonoBehaviour:
   gazeOrigin: {fileID: 561913219}
   headOrigin: {fileID: 1771961798}
   gazeDirection: {x: 0, y: 0, z: 0}
-  simulatedGaze: 1
+  simulatedGaze: 0
   k: 0.087
   highDetailThreshold: 0.5
   mediumDetailThreshold: 0.3
@@ -9616,7 +9616,7 @@ MonoBehaviour:
   gazeOrigin: {fileID: 561913219}
   headOrigin: {fileID: 1771961798}
   gazeDirection: {x: 0, y: 0, z: 0}
-  simulatedGaze: 1
+  simulatedGaze: 0
   k: 0.087
   highDetailThreshold: 0.5
   mediumDetailThreshold: 0.3
@@ -9884,7 +9884,7 @@ MonoBehaviour:
   gazeOrigin: {fileID: 561913219}
   headOrigin: {fileID: 1771961798}
   gazeDirection: {x: 0, y: 0, z: 0}
-  simulatedGaze: 1
+  simulatedGaze: 0
   k: 0.087
   highDetailThreshold: 0.5
   mediumDetailThreshold: 0.3
@@ -10152,7 +10152,7 @@ MonoBehaviour:
   gazeOrigin: {fileID: 561913219}
   headOrigin: {fileID: 1771961798}
   gazeDirection: {x: 0, y: 0, z: 0}
-  simulatedGaze: 1
+  simulatedGaze: 0
   k: 0.087
   highDetailThreshold: 0.5
   mediumDetailThreshold: 0.3
@@ -10539,7 +10539,7 @@ MonoBehaviour:
   gazeOrigin: {fileID: 561913219}
   headOrigin: {fileID: 1771961798}
   gazeDirection: {x: 0, y: 0, z: 0}
-  simulatedGaze: 1
+  simulatedGaze: 0
   k: 0.087
   highDetailThreshold: 0.5
   mediumDetailThreshold: 0.3
@@ -10807,7 +10807,7 @@ MonoBehaviour:
   gazeOrigin: {fileID: 561913219}
   headOrigin: {fileID: 1771961798}
   gazeDirection: {x: 0, y: 0, z: 0}
-  simulatedGaze: 1
+  simulatedGaze: 0
   k: 0.087
   highDetailThreshold: 0.5
   mediumDetailThreshold: 0.3
@@ -11075,7 +11075,7 @@ MonoBehaviour:
   gazeOrigin: {fileID: 561913219}
   headOrigin: {fileID: 1771961798}
   gazeDirection: {x: 0, y: 0, z: 0}
-  simulatedGaze: 1
+  simulatedGaze: 0
   k: 0.087
   highDetailThreshold: 0.5
   mediumDetailThreshold: 0.3
@@ -11343,7 +11343,7 @@ MonoBehaviour:
   gazeOrigin: {fileID: 561913219}
   headOrigin: {fileID: 1771961798}
   gazeDirection: {x: 0, y: 0, z: 0}
-  simulatedGaze: 1
+  simulatedGaze: 0
   k: 0.087
   highDetailThreshold: 0.5
   mediumDetailThreshold: 0.3
@@ -11616,7 +11616,7 @@ MonoBehaviour:
   gazeOrigin: {fileID: 561913219}
   headOrigin: {fileID: 1771961798}
   gazeDirection: {x: 0, y: 0, z: 0}
-  simulatedGaze: 1
+  simulatedGaze: 0
   k: 0.087
   highDetailThreshold: 0.5
   mediumDetailThreshold: 0.3
@@ -11884,7 +11884,7 @@ MonoBehaviour:
   gazeOrigin: {fileID: 561913219}
   headOrigin: {fileID: 1771961798}
   gazeDirection: {x: 0, y: 0, z: 0}
-  simulatedGaze: 1
+  simulatedGaze: 0
   k: 0.087
   highDetailThreshold: 0.5
   mediumDetailThreshold: 0.3
@@ -12152,7 +12152,7 @@ MonoBehaviour:
   gazeOrigin: {fileID: 561913219}
   headOrigin: {fileID: 1771961798}
   gazeDirection: {x: 0, y: 0, z: 0}
-  simulatedGaze: 1
+  simulatedGaze: 0
   k: 0.087
   highDetailThreshold: 0.5
   mediumDetailThreshold: 0.3
@@ -12420,7 +12420,7 @@ MonoBehaviour:
   gazeOrigin: {fileID: 561913219}
   headOrigin: {fileID: 1771961798}
   gazeDirection: {x: 0, y: 0, z: 0}
-  simulatedGaze: 1
+  simulatedGaze: 0
   k: 0.087
   highDetailThreshold: 0.5
   mediumDetailThreshold: 0.3
@@ -12688,7 +12688,7 @@ MonoBehaviour:
   gazeOrigin: {fileID: 561913219}
   headOrigin: {fileID: 1771961798}
   gazeDirection: {x: 0, y: 0, z: 0}
-  simulatedGaze: 1
+  simulatedGaze: 0
   k: 0.087
   highDetailThreshold: 0.5
   mediumDetailThreshold: 0.3
@@ -12956,7 +12956,7 @@ MonoBehaviour:
   gazeOrigin: {fileID: 561913219}
   headOrigin: {fileID: 1771961798}
   gazeDirection: {x: 0, y: 0, z: 0}
-  simulatedGaze: 1
+  simulatedGaze: 0
   k: 0.087
   highDetailThreshold: 0.5
   mediumDetailThreshold: 0.3
@@ -13332,7 +13332,7 @@ MonoBehaviour:
   gazeOrigin: {fileID: 561913219}
   headOrigin: {fileID: 1771961798}
   gazeDirection: {x: 0, y: 0, z: 0}
-  simulatedGaze: 1
+  simulatedGaze: 0
   k: 0.087
   highDetailThreshold: 0.5
   mediumDetailThreshold: 0.3
@@ -13600,7 +13600,7 @@ MonoBehaviour:
   gazeOrigin: {fileID: 561913219}
   headOrigin: {fileID: 1771961798}
   gazeDirection: {x: 0, y: 0, z: 0}
-  simulatedGaze: 1
+  simulatedGaze: 0
   k: 0.087
   highDetailThreshold: 0.5
   mediumDetailThreshold: 0.3
@@ -13868,7 +13868,7 @@ MonoBehaviour:
   gazeOrigin: {fileID: 561913219}
   headOrigin: {fileID: 1771961798}
   gazeDirection: {x: 0, y: 0, z: 0}
-  simulatedGaze: 1
+  simulatedGaze: 0
   k: 0.087
   highDetailThreshold: 0.5
   mediumDetailThreshold: 0.3
@@ -14136,7 +14136,7 @@ MonoBehaviour:
   gazeOrigin: {fileID: 561913219}
   headOrigin: {fileID: 1771961798}
   gazeDirection: {x: 0, y: 0, z: 0}
-  simulatedGaze: 1
+  simulatedGaze: 0
   k: 0.087
   highDetailThreshold: 0.5
   mediumDetailThreshold: 0.3
@@ -14404,7 +14404,7 @@ MonoBehaviour:
   gazeOrigin: {fileID: 561913219}
   headOrigin: {fileID: 1771961798}
   gazeDirection: {x: 0, y: 0, z: 0}
-  simulatedGaze: 1
+  simulatedGaze: 0
   k: 0.087
   highDetailThreshold: 0.5
   mediumDetailThreshold: 0.3
@@ -14672,7 +14672,7 @@ MonoBehaviour:
   gazeOrigin: {fileID: 561913219}
   headOrigin: {fileID: 1771961798}
   gazeDirection: {x: 0, y: 0, z: 0}
-  simulatedGaze: 1
+  simulatedGaze: 0
   k: 0.087
   highDetailThreshold: 0.5
   mediumDetailThreshold: 0.3
@@ -14940,7 +14940,7 @@ MonoBehaviour:
   gazeOrigin: {fileID: 561913219}
   headOrigin: {fileID: 1771961798}
   gazeDirection: {x: 0, y: 0, z: 0}
-  simulatedGaze: 1
+  simulatedGaze: 0
   k: 0.087
   highDetailThreshold: 0.5
   mediumDetailThreshold: 0.3
@@ -15208,7 +15208,7 @@ MonoBehaviour:
   gazeOrigin: {fileID: 561913219}
   headOrigin: {fileID: 1771961798}
   gazeDirection: {x: 0, y: 0, z: 0}
-  simulatedGaze: 1
+  simulatedGaze: 0
   k: 0.087
   highDetailThreshold: 0.5
   mediumDetailThreshold: 0.3
@@ -15476,7 +15476,7 @@ MonoBehaviour:
   gazeOrigin: {fileID: 561913219}
   headOrigin: {fileID: 1771961798}
   gazeDirection: {x: 0, y: 0, z: 0}
-  simulatedGaze: 1
+  simulatedGaze: 0
   k: 0.087
   highDetailThreshold: 0.5
   mediumDetailThreshold: 0.3
@@ -15744,7 +15744,7 @@ MonoBehaviour:
   gazeOrigin: {fileID: 561913219}
   headOrigin: {fileID: 1771961798}
   gazeDirection: {x: 0, y: 0, z: 0}
-  simulatedGaze: 1
+  simulatedGaze: 0
   k: 0.087
   highDetailThreshold: 0.5
   mediumDetailThreshold: 0.3
@@ -16012,7 +16012,7 @@ MonoBehaviour:
   gazeOrigin: {fileID: 561913219}
   headOrigin: {fileID: 1771961798}
   gazeDirection: {x: 0, y: 0, z: 0}
-  simulatedGaze: 1
+  simulatedGaze: 0
   k: 0.087
   highDetailThreshold: 0.5
   mediumDetailThreshold: 0.3
@@ -16280,7 +16280,7 @@ MonoBehaviour:
   gazeOrigin: {fileID: 561913219}
   headOrigin: {fileID: 1771961798}
   gazeDirection: {x: 0, y: 0, z: 0}
-  simulatedGaze: 1
+  simulatedGaze: 0
   k: 0.087
   highDetailThreshold: 0.5
   mediumDetailThreshold: 0.3
@@ -16548,7 +16548,7 @@ MonoBehaviour:
   gazeOrigin: {fileID: 561913219}
   headOrigin: {fileID: 1771961798}
   gazeDirection: {x: 0, y: 0, z: 0}
-  simulatedGaze: 1
+  simulatedGaze: 0
   k: 0.087
   highDetailThreshold: 0.5
   mediumDetailThreshold: 0.3
@@ -16816,7 +16816,7 @@ MonoBehaviour:
   gazeOrigin: {fileID: 561913219}
   headOrigin: {fileID: 1771961798}
   gazeDirection: {x: 0, y: 0, z: 0}
-  simulatedGaze: 1
+  simulatedGaze: 0
   k: 0.087
   highDetailThreshold: 0.5
   mediumDetailThreshold: 0.3
@@ -17084,7 +17084,7 @@ MonoBehaviour:
   gazeOrigin: {fileID: 561913219}
   headOrigin: {fileID: 1771961798}
   gazeDirection: {x: 0, y: 0, z: 0}
-  simulatedGaze: 1
+  simulatedGaze: 0
   k: 0.087
   highDetailThreshold: 0.5
   mediumDetailThreshold: 0.3
@@ -17398,7 +17398,7 @@ MonoBehaviour:
   gazeOrigin: {fileID: 561913219}
   headOrigin: {fileID: 1771961798}
   gazeDirection: {x: 0, y: 0, z: 0}
-  simulatedGaze: 1
+  simulatedGaze: 0
   k: 0.087
   highDetailThreshold: 0.5
   mediumDetailThreshold: 0.3
@@ -17666,7 +17666,7 @@ MonoBehaviour:
   gazeOrigin: {fileID: 561913219}
   headOrigin: {fileID: 1771961798}
   gazeDirection: {x: 0, y: 0, z: 0}
-  simulatedGaze: 1
+  simulatedGaze: 0
   k: 0.087
   highDetailThreshold: 0.5
   mediumDetailThreshold: 0.3
@@ -17934,7 +17934,7 @@ MonoBehaviour:
   gazeOrigin: {fileID: 561913219}
   headOrigin: {fileID: 1771961798}
   gazeDirection: {x: 0, y: 0, z: 0}
-  simulatedGaze: 1
+  simulatedGaze: 0
   k: 0.087
   highDetailThreshold: 0.5
   mediumDetailThreshold: 0.3
@@ -18202,7 +18202,7 @@ MonoBehaviour:
   gazeOrigin: {fileID: 561913219}
   headOrigin: {fileID: 1771961798}
   gazeDirection: {x: 0, y: 0, z: 0}
-  simulatedGaze: 1
+  simulatedGaze: 0
   k: 0.087
   highDetailThreshold: 0.5
   mediumDetailThreshold: 0.3
@@ -18470,7 +18470,7 @@ MonoBehaviour:
   gazeOrigin: {fileID: 561913219}
   headOrigin: {fileID: 1771961798}
   gazeDirection: {x: 0, y: 0, z: 0}
-  simulatedGaze: 1
+  simulatedGaze: 0
   k: 0.087
   highDetailThreshold: 0.5
   mediumDetailThreshold: 0.3
@@ -18738,7 +18738,7 @@ MonoBehaviour:
   gazeOrigin: {fileID: 561913219}
   headOrigin: {fileID: 1771961798}
   gazeDirection: {x: 0, y: 0, z: 0}
-  simulatedGaze: 1
+  simulatedGaze: 0
   k: 0.087
   highDetailThreshold: 0.5
   mediumDetailThreshold: 0.3
@@ -19006,7 +19006,7 @@ MonoBehaviour:
   gazeOrigin: {fileID: 561913219}
   headOrigin: {fileID: 1771961798}
   gazeDirection: {x: 0, y: 0, z: 0}
-  simulatedGaze: 1
+  simulatedGaze: 0
   k: 0.087
   highDetailThreshold: 0.5
   mediumDetailThreshold: 0.3
@@ -19274,7 +19274,7 @@ MonoBehaviour:
   gazeOrigin: {fileID: 561913219}
   headOrigin: {fileID: 1771961798}
   gazeDirection: {x: 0, y: 0, z: 0}
-  simulatedGaze: 1
+  simulatedGaze: 0
   k: 0.087
   highDetailThreshold: 0.5
   mediumDetailThreshold: 0.3
@@ -19542,7 +19542,7 @@ MonoBehaviour:
   gazeOrigin: {fileID: 561913219}
   headOrigin: {fileID: 1771961798}
   gazeDirection: {x: 0, y: 0, z: 0}
-  simulatedGaze: 1
+  simulatedGaze: 0
   k: 0.087
   highDetailThreshold: 0.5
   mediumDetailThreshold: 0.3
@@ -19810,7 +19810,7 @@ MonoBehaviour:
   gazeOrigin: {fileID: 561913219}
   headOrigin: {fileID: 1771961798}
   gazeDirection: {x: 0, y: 0, z: 0}
-  simulatedGaze: 1
+  simulatedGaze: 0
   k: 0.087
   highDetailThreshold: 0.5
   mediumDetailThreshold: 0.3
@@ -20078,7 +20078,7 @@ MonoBehaviour:
   gazeOrigin: {fileID: 561913219}
   headOrigin: {fileID: 1771961798}
   gazeDirection: {x: 0, y: 0, z: 0}
-  simulatedGaze: 1
+  simulatedGaze: 0
   k: 0.087
   highDetailThreshold: 0.5
   mediumDetailThreshold: 0.3
@@ -20346,7 +20346,7 @@ MonoBehaviour:
   gazeOrigin: {fileID: 561913219}
   headOrigin: {fileID: 1771961798}
   gazeDirection: {x: 0, y: 0, z: 0}
-  simulatedGaze: 1
+  simulatedGaze: 0
   k: 0.087
   highDetailThreshold: 0.5
   mediumDetailThreshold: 0.3
@@ -20614,7 +20614,7 @@ MonoBehaviour:
   gazeOrigin: {fileID: 561913219}
   headOrigin: {fileID: 1771961798}
   gazeDirection: {x: 0, y: 0, z: 0}
-  simulatedGaze: 1
+  simulatedGaze: 0
   k: 0.087
   highDetailThreshold: 0.5
   mediumDetailThreshold: 0.3
@@ -20882,7 +20882,7 @@ MonoBehaviour:
   gazeOrigin: {fileID: 561913219}
   headOrigin: {fileID: 1771961798}
   gazeDirection: {x: 0, y: 0, z: 0}
-  simulatedGaze: 1
+  simulatedGaze: 0
   k: 0.087
   highDetailThreshold: 0.5
   mediumDetailThreshold: 0.3
@@ -21150,7 +21150,7 @@ MonoBehaviour:
   gazeOrigin: {fileID: 561913219}
   headOrigin: {fileID: 1771961798}
   gazeDirection: {x: 0, y: 0, z: 0}
-  simulatedGaze: 1
+  simulatedGaze: 0
   k: 0.087
   highDetailThreshold: 0.5
   mediumDetailThreshold: 0.3
@@ -21418,7 +21418,7 @@ MonoBehaviour:
   gazeOrigin: {fileID: 561913219}
   headOrigin: {fileID: 1771961798}
   gazeDirection: {x: 0, y: 0, z: 0}
-  simulatedGaze: 1
+  simulatedGaze: 0
   k: 0.087
   highDetailThreshold: 0.5
   mediumDetailThreshold: 0.3
@@ -21686,7 +21686,7 @@ MonoBehaviour:
   gazeOrigin: {fileID: 561913219}
   headOrigin: {fileID: 1771961798}
   gazeDirection: {x: 0, y: 0, z: 0}
-  simulatedGaze: 1
+  simulatedGaze: 0
   k: 0.087
   highDetailThreshold: 0.5
   mediumDetailThreshold: 0.3
@@ -21954,7 +21954,7 @@ MonoBehaviour:
   gazeOrigin: {fileID: 561913219}
   headOrigin: {fileID: 1771961798}
   gazeDirection: {x: 0, y: 0, z: 0}
-  simulatedGaze: 1
+  simulatedGaze: 0
   k: 0.087
   highDetailThreshold: 0.5
   mediumDetailThreshold: 0.3
@@ -22222,7 +22222,7 @@ MonoBehaviour:
   gazeOrigin: {fileID: 561913219}
   headOrigin: {fileID: 1771961798}
   gazeDirection: {x: 0, y: 0, z: 0}
-  simulatedGaze: 1
+  simulatedGaze: 0
   k: 0.087
   highDetailThreshold: 0.5
   mediumDetailThreshold: 0.3
@@ -22490,7 +22490,7 @@ MonoBehaviour:
   gazeOrigin: {fileID: 561913219}
   headOrigin: {fileID: 1771961798}
   gazeDirection: {x: 0, y: 0, z: 0}
-  simulatedGaze: 1
+  simulatedGaze: 0
   k: 0.087
   highDetailThreshold: 0.5
   mediumDetailThreshold: 0.3
@@ -22758,7 +22758,7 @@ MonoBehaviour:
   gazeOrigin: {fileID: 561913219}
   headOrigin: {fileID: 1771961798}
   gazeDirection: {x: 0, y: 0, z: 0}
-  simulatedGaze: 1
+  simulatedGaze: 0
   k: 0.087
   highDetailThreshold: 0.5
   mediumDetailThreshold: 0.3
@@ -23026,7 +23026,7 @@ MonoBehaviour:
   gazeOrigin: {fileID: 561913219}
   headOrigin: {fileID: 1771961798}
   gazeDirection: {x: 0, y: 0, z: 0}
-  simulatedGaze: 1
+  simulatedGaze: 0
   k: 0.087
   highDetailThreshold: 0.5
   mediumDetailThreshold: 0.3
@@ -23294,7 +23294,7 @@ MonoBehaviour:
   gazeOrigin: {fileID: 561913219}
   headOrigin: {fileID: 1771961798}
   gazeDirection: {x: 0, y: 0, z: 0}
-  simulatedGaze: 1
+  simulatedGaze: 0
   k: 0.087
   highDetailThreshold: 0.5
   mediumDetailThreshold: 0.3
@@ -23562,7 +23562,7 @@ MonoBehaviour:
   gazeOrigin: {fileID: 561913219}
   headOrigin: {fileID: 1771961798}
   gazeDirection: {x: 0, y: 0, z: 0}
-  simulatedGaze: 1
+  simulatedGaze: 0
   k: 0.087
   highDetailThreshold: 0.5
   mediumDetailThreshold: 0.3
@@ -23830,7 +23830,7 @@ MonoBehaviour:
   gazeOrigin: {fileID: 561913219}
   headOrigin: {fileID: 1771961798}
   gazeDirection: {x: 0, y: 0, z: 0}
-  simulatedGaze: 1
+  simulatedGaze: 0
   k: 0.087
   highDetailThreshold: 0.5
   mediumDetailThreshold: 0.3
@@ -24098,7 +24098,7 @@ MonoBehaviour:
   gazeOrigin: {fileID: 561913219}
   headOrigin: {fileID: 1771961798}
   gazeDirection: {x: 0, y: 0, z: 0}
-  simulatedGaze: 1
+  simulatedGaze: 0
   k: 0.087
   highDetailThreshold: 0.5
   mediumDetailThreshold: 0.3
@@ -24366,7 +24366,7 @@ MonoBehaviour:
   gazeOrigin: {fileID: 561913219}
   headOrigin: {fileID: 1771961798}
   gazeDirection: {x: 0, y: 0, z: 0}
-  simulatedGaze: 1
+  simulatedGaze: 0
   k: 0.087
   highDetailThreshold: 0.5
   mediumDetailThreshold: 0.3
@@ -24634,7 +24634,7 @@ MonoBehaviour:
   gazeOrigin: {fileID: 561913219}
   headOrigin: {fileID: 1771961798}
   gazeDirection: {x: 0, y: 0, z: 0}
-  simulatedGaze: 1
+  simulatedGaze: 0
   k: 0.087
   highDetailThreshold: 0.5
   mediumDetailThreshold: 0.3
@@ -24902,7 +24902,7 @@ MonoBehaviour:
   gazeOrigin: {fileID: 561913219}
   headOrigin: {fileID: 1771961798}
   gazeDirection: {x: 0, y: 0, z: 0}
-  simulatedGaze: 1
+  simulatedGaze: 0
   k: 0.087
   highDetailThreshold: 0.5
   mediumDetailThreshold: 0.3
@@ -25170,7 +25170,7 @@ MonoBehaviour:
   gazeOrigin: {fileID: 561913219}
   headOrigin: {fileID: 1771961798}
   gazeDirection: {x: 0, y: 0, z: 0}
-  simulatedGaze: 1
+  simulatedGaze: 0
   k: 0.087
   highDetailThreshold: 0.5
   mediumDetailThreshold: 0.3
@@ -25438,7 +25438,7 @@ MonoBehaviour:
   gazeOrigin: {fileID: 561913219}
   headOrigin: {fileID: 1771961798}
   gazeDirection: {x: 0, y: 0, z: 0}
-  simulatedGaze: 1
+  simulatedGaze: 0
   k: 0.087
   highDetailThreshold: 0.5
   mediumDetailThreshold: 0.3
@@ -25706,7 +25706,7 @@ MonoBehaviour:
   gazeOrigin: {fileID: 561913219}
   headOrigin: {fileID: 1771961798}
   gazeDirection: {x: 0, y: 0, z: 0}
-  simulatedGaze: 1
+  simulatedGaze: 0
   k: 0.087
   highDetailThreshold: 0.5
   mediumDetailThreshold: 0.3
@@ -25974,7 +25974,7 @@ MonoBehaviour:
   gazeOrigin: {fileID: 561913219}
   headOrigin: {fileID: 1771961798}
   gazeDirection: {x: 0, y: 0, z: 0}
-  simulatedGaze: 1
+  simulatedGaze: 0
   k: 0.087
   highDetailThreshold: 0.5
   mediumDetailThreshold: 0.3
@@ -26242,7 +26242,7 @@ MonoBehaviour:
   gazeOrigin: {fileID: 561913219}
   headOrigin: {fileID: 1771961798}
   gazeDirection: {x: 0, y: 0, z: 0}
-  simulatedGaze: 1
+  simulatedGaze: 0
   k: 0.087
   highDetailThreshold: 0.5
   mediumDetailThreshold: 0.3
@@ -26510,7 +26510,7 @@ MonoBehaviour:
   gazeOrigin: {fileID: 561913219}
   headOrigin: {fileID: 1771961798}
   gazeDirection: {x: 0, y: 0, z: 0}
-  simulatedGaze: 1
+  simulatedGaze: 0
   k: 0.087
   highDetailThreshold: 0.5
   mediumDetailThreshold: 0.3
@@ -26778,7 +26778,7 @@ MonoBehaviour:
   gazeOrigin: {fileID: 561913219}
   headOrigin: {fileID: 1771961798}
   gazeDirection: {x: 0, y: 0, z: 0}
-  simulatedGaze: 1
+  simulatedGaze: 0
   k: 0.087
   highDetailThreshold: 0.5
   mediumDetailThreshold: 0.3
@@ -27046,7 +27046,7 @@ MonoBehaviour:
   gazeOrigin: {fileID: 561913219}
   headOrigin: {fileID: 1771961798}
   gazeDirection: {x: 0, y: 0, z: 0}
-  simulatedGaze: 1
+  simulatedGaze: 0
   k: 0.087
   highDetailThreshold: 0.5
   mediumDetailThreshold: 0.3
@@ -27314,7 +27314,7 @@ MonoBehaviour:
   gazeOrigin: {fileID: 561913219}
   headOrigin: {fileID: 1771961798}
   gazeDirection: {x: 0, y: 0, z: 0}
-  simulatedGaze: 1
+  simulatedGaze: 0
   k: 0.087
   highDetailThreshold: 0.5
   mediumDetailThreshold: 0.3
@@ -27582,7 +27582,7 @@ MonoBehaviour:
   gazeOrigin: {fileID: 561913219}
   headOrigin: {fileID: 1771961798}
   gazeDirection: {x: 0, y: 0, z: 0}
-  simulatedGaze: 1
+  simulatedGaze: 0
   k: 0.087
   highDetailThreshold: 0.5
   mediumDetailThreshold: 0.3
@@ -28041,7 +28041,7 @@ MonoBehaviour:
   gazeOrigin: {fileID: 561913219}
   headOrigin: {fileID: 1771961798}
   gazeDirection: {x: 0, y: 0, z: 0}
-  simulatedGaze: 1
+  simulatedGaze: 0
   k: 0.087
   highDetailThreshold: 0.5
   mediumDetailThreshold: 0.3
@@ -28309,7 +28309,7 @@ MonoBehaviour:
   gazeOrigin: {fileID: 561913219}
   headOrigin: {fileID: 1771961798}
   gazeDirection: {x: 0, y: 0, z: 0}
-  simulatedGaze: 1
+  simulatedGaze: 0
   k: 0.087
   highDetailThreshold: 0.5
   mediumDetailThreshold: 0.3
@@ -28577,7 +28577,7 @@ MonoBehaviour:
   gazeOrigin: {fileID: 561913219}
   headOrigin: {fileID: 1771961798}
   gazeDirection: {x: 0, y: 0, z: 0}
-  simulatedGaze: 1
+  simulatedGaze: 0
   k: 0.087
   highDetailThreshold: 0.5
   mediumDetailThreshold: 0.3
@@ -28845,7 +28845,7 @@ MonoBehaviour:
   gazeOrigin: {fileID: 561913219}
   headOrigin: {fileID: 1771961798}
   gazeDirection: {x: 0, y: 0, z: 0}
-  simulatedGaze: 1
+  simulatedGaze: 0
   k: 0.087
   highDetailThreshold: 0.5
   mediumDetailThreshold: 0.3
@@ -29158,7 +29158,7 @@ MonoBehaviour:
   gazeOrigin: {fileID: 561913219}
   headOrigin: {fileID: 1771961798}
   gazeDirection: {x: 0, y: 0, z: 0}
-  simulatedGaze: 1
+  simulatedGaze: 0
   k: 0.087
   highDetailThreshold: 0.5
   mediumDetailThreshold: 0.3
@@ -29426,7 +29426,7 @@ MonoBehaviour:
   gazeOrigin: {fileID: 561913219}
   headOrigin: {fileID: 1771961798}
   gazeDirection: {x: 0, y: 0, z: 0}
-  simulatedGaze: 1
+  simulatedGaze: 0
   k: 0.087
   highDetailThreshold: 0.5
   mediumDetailThreshold: 0.3
@@ -29694,7 +29694,7 @@ MonoBehaviour:
   gazeOrigin: {fileID: 561913219}
   headOrigin: {fileID: 1771961798}
   gazeDirection: {x: 0, y: 0, z: 0}
-  simulatedGaze: 1
+  simulatedGaze: 0
   k: 0.087
   highDetailThreshold: 0.5
   mediumDetailThreshold: 0.3
@@ -29962,7 +29962,7 @@ MonoBehaviour:
   gazeOrigin: {fileID: 561913219}
   headOrigin: {fileID: 1771961798}
   gazeDirection: {x: 0, y: 0, z: 0}
-  simulatedGaze: 1
+  simulatedGaze: 0
   k: 0.087
   highDetailThreshold: 0.5
   mediumDetailThreshold: 0.3
@@ -30230,7 +30230,7 @@ MonoBehaviour:
   gazeOrigin: {fileID: 561913219}
   headOrigin: {fileID: 1771961798}
   gazeDirection: {x: 0, y: 0, z: 0}
-  simulatedGaze: 1
+  simulatedGaze: 0
   k: 0.087
   highDetailThreshold: 0.5
   mediumDetailThreshold: 0.3
@@ -30498,7 +30498,7 @@ MonoBehaviour:
   gazeOrigin: {fileID: 561913219}
   headOrigin: {fileID: 1771961798}
   gazeDirection: {x: 0, y: 0, z: 0}
-  simulatedGaze: 1
+  simulatedGaze: 0
   k: 0.087
   highDetailThreshold: 0.5
   mediumDetailThreshold: 0.3
@@ -30766,7 +30766,7 @@ MonoBehaviour:
   gazeOrigin: {fileID: 561913219}
   headOrigin: {fileID: 1771961798}
   gazeDirection: {x: 0, y: 0, z: 0}
-  simulatedGaze: 1
+  simulatedGaze: 0
   k: 0.087
   highDetailThreshold: 0.5
   mediumDetailThreshold: 0.3
@@ -31034,7 +31034,7 @@ MonoBehaviour:
   gazeOrigin: {fileID: 561913219}
   headOrigin: {fileID: 1771961798}
   gazeDirection: {x: 0, y: 0, z: 0}
-  simulatedGaze: 1
+  simulatedGaze: 0
   k: 0.087
   highDetailThreshold: 0.5
   mediumDetailThreshold: 0.3
@@ -31302,7 +31302,7 @@ MonoBehaviour:
   gazeOrigin: {fileID: 561913219}
   headOrigin: {fileID: 1771961798}
   gazeDirection: {x: 0, y: 0, z: 0}
-  simulatedGaze: 1
+  simulatedGaze: 0
   k: 0.087
   highDetailThreshold: 0.5
   mediumDetailThreshold: 0.3
@@ -31570,7 +31570,7 @@ MonoBehaviour:
   gazeOrigin: {fileID: 561913219}
   headOrigin: {fileID: 1771961798}
   gazeDirection: {x: 0, y: 0, z: 0}
-  simulatedGaze: 1
+  simulatedGaze: 0
   k: 0.087
   highDetailThreshold: 0.5
   mediumDetailThreshold: 0.3
@@ -31838,7 +31838,7 @@ MonoBehaviour:
   gazeOrigin: {fileID: 561913219}
   headOrigin: {fileID: 1771961798}
   gazeDirection: {x: 0, y: 0, z: 0}
-  simulatedGaze: 1
+  simulatedGaze: 0
   k: 0.087
   highDetailThreshold: 0.5
   mediumDetailThreshold: 0.3
@@ -32106,7 +32106,7 @@ MonoBehaviour:
   gazeOrigin: {fileID: 561913219}
   headOrigin: {fileID: 1771961798}
   gazeDirection: {x: 0, y: 0, z: 0}
-  simulatedGaze: 1
+  simulatedGaze: 0
   k: 0.087
   highDetailThreshold: 0.5
   mediumDetailThreshold: 0.3
@@ -32374,7 +32374,7 @@ MonoBehaviour:
   gazeOrigin: {fileID: 561913219}
   headOrigin: {fileID: 1771961798}
   gazeDirection: {x: 0, y: 0, z: 0}
-  simulatedGaze: 1
+  simulatedGaze: 0
   k: 0.087
   highDetailThreshold: 0.5
   mediumDetailThreshold: 0.3
@@ -32642,7 +32642,7 @@ MonoBehaviour:
   gazeOrigin: {fileID: 561913219}
   headOrigin: {fileID: 1771961798}
   gazeDirection: {x: 0, y: 0, z: 0}
-  simulatedGaze: 1
+  simulatedGaze: 0
   k: 0.087
   highDetailThreshold: 0.5
   mediumDetailThreshold: 0.3
@@ -32910,7 +32910,7 @@ MonoBehaviour:
   gazeOrigin: {fileID: 561913219}
   headOrigin: {fileID: 1771961798}
   gazeDirection: {x: 0, y: 0, z: 0}
-  simulatedGaze: 1
+  simulatedGaze: 0
   k: 0.087
   highDetailThreshold: 0.5
   mediumDetailThreshold: 0.3
@@ -33178,7 +33178,7 @@ MonoBehaviour:
   gazeOrigin: {fileID: 561913219}
   headOrigin: {fileID: 1771961798}
   gazeDirection: {x: 0, y: 0, z: 0}
-  simulatedGaze: 1
+  simulatedGaze: 0
   k: 0.087
   highDetailThreshold: 0.5
   mediumDetailThreshold: 0.3
@@ -33446,7 +33446,7 @@ MonoBehaviour:
   gazeOrigin: {fileID: 561913219}
   headOrigin: {fileID: 1771961798}
   gazeDirection: {x: 0, y: 0, z: 0}
-  simulatedGaze: 1
+  simulatedGaze: 0
   k: 0.087
   highDetailThreshold: 0.5
   mediumDetailThreshold: 0.3
@@ -33714,7 +33714,7 @@ MonoBehaviour:
   gazeOrigin: {fileID: 561913219}
   headOrigin: {fileID: 1771961798}
   gazeDirection: {x: 0, y: 0, z: 0}
-  simulatedGaze: 1
+  simulatedGaze: 0
   k: 0.087
   highDetailThreshold: 0.5
   mediumDetailThreshold: 0.3
@@ -33982,7 +33982,7 @@ MonoBehaviour:
   gazeOrigin: {fileID: 561913219}
   headOrigin: {fileID: 1771961798}
   gazeDirection: {x: 0, y: 0, z: 0}
-  simulatedGaze: 1
+  simulatedGaze: 0
   k: 0.087
   highDetailThreshold: 0.5
   mediumDetailThreshold: 0.3
@@ -34250,7 +34250,7 @@ MonoBehaviour:
   gazeOrigin: {fileID: 561913219}
   headOrigin: {fileID: 1771961798}
   gazeDirection: {x: 0, y: 0, z: 0}
-  simulatedGaze: 1
+  simulatedGaze: 0
   k: 0.087
   highDetailThreshold: 0.5
   mediumDetailThreshold: 0.3
@@ -34518,7 +34518,7 @@ MonoBehaviour:
   gazeOrigin: {fileID: 561913219}
   headOrigin: {fileID: 1771961798}
   gazeDirection: {x: 0, y: 0, z: 0}
-  simulatedGaze: 1
+  simulatedGaze: 0
   k: 0.087
   highDetailThreshold: 0.5
   mediumDetailThreshold: 0.3
@@ -34786,7 +34786,7 @@ MonoBehaviour:
   gazeOrigin: {fileID: 561913219}
   headOrigin: {fileID: 1771961798}
   gazeDirection: {x: 0, y: 0, z: 0}
-  simulatedGaze: 1
+  simulatedGaze: 0
   k: 0.087
   highDetailThreshold: 0.5
   mediumDetailThreshold: 0.3
@@ -35054,7 +35054,7 @@ MonoBehaviour:
   gazeOrigin: {fileID: 561913219}
   headOrigin: {fileID: 1771961798}
   gazeDirection: {x: 0, y: 0, z: 0}
-  simulatedGaze: 1
+  simulatedGaze: 0
   k: 0.087
   highDetailThreshold: 0.5
   mediumDetailThreshold: 0.3
@@ -35322,7 +35322,7 @@ MonoBehaviour:
   gazeOrigin: {fileID: 561913219}
   headOrigin: {fileID: 1771961798}
   gazeDirection: {x: 0, y: 0, z: 0}
-  simulatedGaze: 1
+  simulatedGaze: 0
   k: 0.087
   highDetailThreshold: 0.5
   mediumDetailThreshold: 0.3
@@ -35590,7 +35590,7 @@ MonoBehaviour:
   gazeOrigin: {fileID: 561913219}
   headOrigin: {fileID: 1771961798}
   gazeDirection: {x: 0, y: 0, z: 0}
-  simulatedGaze: 1
+  simulatedGaze: 0
   k: 0.087
   highDetailThreshold: 0.5
   mediumDetailThreshold: 0.3
@@ -35858,7 +35858,7 @@ MonoBehaviour:
   gazeOrigin: {fileID: 561913219}
   headOrigin: {fileID: 1771961798}
   gazeDirection: {x: 0, y: 0, z: 0}
-  simulatedGaze: 1
+  simulatedGaze: 0
   k: 0.087
   highDetailThreshold: 0.5
   mediumDetailThreshold: 0.3
@@ -36126,7 +36126,7 @@ MonoBehaviour:
   gazeOrigin: {fileID: 561913219}
   headOrigin: {fileID: 1771961798}
   gazeDirection: {x: 0, y: 0, z: 0}
-  simulatedGaze: 1
+  simulatedGaze: 0
   k: 0.087
   highDetailThreshold: 0.5
   mediumDetailThreshold: 0.3
@@ -36394,7 +36394,7 @@ MonoBehaviour:
   gazeOrigin: {fileID: 561913219}
   headOrigin: {fileID: 1771961798}
   gazeDirection: {x: 0, y: 0, z: 0}
-  simulatedGaze: 1
+  simulatedGaze: 0
   k: 0.087
   highDetailThreshold: 0.5
   mediumDetailThreshold: 0.3
@@ -36662,7 +36662,7 @@ MonoBehaviour:
   gazeOrigin: {fileID: 561913219}
   headOrigin: {fileID: 1771961798}
   gazeDirection: {x: 0, y: 0, z: 0}
-  simulatedGaze: 1
+  simulatedGaze: 0
   k: 0.087
   highDetailThreshold: 0.5
   mediumDetailThreshold: 0.3
@@ -36930,7 +36930,7 @@ MonoBehaviour:
   gazeOrigin: {fileID: 561913219}
   headOrigin: {fileID: 1771961798}
   gazeDirection: {x: 0, y: 0, z: 0}
-  simulatedGaze: 1
+  simulatedGaze: 0
   k: 0.087
   highDetailThreshold: 0.5
   mediumDetailThreshold: 0.3
@@ -37198,7 +37198,7 @@ MonoBehaviour:
   gazeOrigin: {fileID: 561913219}
   headOrigin: {fileID: 1771961798}
   gazeDirection: {x: 0, y: 0, z: 0}
-  simulatedGaze: 1
+  simulatedGaze: 0
   k: 0.087
   highDetailThreshold: 0.5
   mediumDetailThreshold: 0.3
@@ -37466,7 +37466,7 @@ MonoBehaviour:
   gazeOrigin: {fileID: 561913219}
   headOrigin: {fileID: 1771961798}
   gazeDirection: {x: 0, y: 0, z: 0}
-  simulatedGaze: 1
+  simulatedGaze: 0
   k: 0.087
   highDetailThreshold: 0.5
   mediumDetailThreshold: 0.3
@@ -37734,7 +37734,7 @@ MonoBehaviour:
   gazeOrigin: {fileID: 561913219}
   headOrigin: {fileID: 1771961798}
   gazeDirection: {x: 0, y: 0, z: 0}
-  simulatedGaze: 1
+  simulatedGaze: 0
   k: 0.087
   highDetailThreshold: 0.5
   mediumDetailThreshold: 0.3
@@ -38002,7 +38002,7 @@ MonoBehaviour:
   gazeOrigin: {fileID: 561913219}
   headOrigin: {fileID: 1771961798}
   gazeDirection: {x: 0, y: 0, z: 0}
-  simulatedGaze: 1
+  simulatedGaze: 0
   k: 0.087
   highDetailThreshold: 0.5
   mediumDetailThreshold: 0.3
@@ -38270,7 +38270,7 @@ MonoBehaviour:
   gazeOrigin: {fileID: 561913219}
   headOrigin: {fileID: 1771961798}
   gazeDirection: {x: 0, y: 0, z: 0}
-  simulatedGaze: 1
+  simulatedGaze: 0
   k: 0.087
   highDetailThreshold: 0.5
   mediumDetailThreshold: 0.3
@@ -38538,7 +38538,7 @@ MonoBehaviour:
   gazeOrigin: {fileID: 561913219}
   headOrigin: {fileID: 1771961798}
   gazeDirection: {x: 0, y: 0, z: 0}
-  simulatedGaze: 1
+  simulatedGaze: 0
   k: 0.087
   highDetailThreshold: 0.5
   mediumDetailThreshold: 0.3
@@ -38806,7 +38806,7 @@ MonoBehaviour:
   gazeOrigin: {fileID: 561913219}
   headOrigin: {fileID: 1771961798}
   gazeDirection: {x: 0, y: 0, z: 0}
-  simulatedGaze: 1
+  simulatedGaze: 0
   k: 0.087
   highDetailThreshold: 0.5
   mediumDetailThreshold: 0.3
@@ -39074,7 +39074,7 @@ MonoBehaviour:
   gazeOrigin: {fileID: 561913219}
   headOrigin: {fileID: 1771961798}
   gazeDirection: {x: 0, y: 0, z: 0}
-  simulatedGaze: 1
+  simulatedGaze: 0
   k: 0.087
   highDetailThreshold: 0.5
   mediumDetailThreshold: 0.3
@@ -39342,7 +39342,7 @@ MonoBehaviour:
   gazeOrigin: {fileID: 561913219}
   headOrigin: {fileID: 1771961798}
   gazeDirection: {x: 0, y: 0, z: 0}
-  simulatedGaze: 1
+  simulatedGaze: 0
   k: 0.087
   highDetailThreshold: 0.5
   mediumDetailThreshold: 0.3
@@ -39610,7 +39610,7 @@ MonoBehaviour:
   gazeOrigin: {fileID: 561913219}
   headOrigin: {fileID: 1771961798}
   gazeDirection: {x: 0, y: 0, z: 0}
-  simulatedGaze: 1
+  simulatedGaze: 0
   k: 0.087
   highDetailThreshold: 0.5
   mediumDetailThreshold: 0.3
@@ -39986,7 +39986,7 @@ MonoBehaviour:
   gazeOrigin: {fileID: 561913219}
   headOrigin: {fileID: 1771961798}
   gazeDirection: {x: 0, y: 0, z: 0}
-  simulatedGaze: 1
+  simulatedGaze: 0
   k: 0.087
   highDetailThreshold: 0.5
   mediumDetailThreshold: 0.3
@@ -40254,7 +40254,7 @@ MonoBehaviour:
   gazeOrigin: {fileID: 561913219}
   headOrigin: {fileID: 1771961798}
   gazeDirection: {x: 0, y: 0, z: 0}
-  simulatedGaze: 1
+  simulatedGaze: 0
   k: 0.087
   highDetailThreshold: 0.5
   mediumDetailThreshold: 0.3
@@ -40522,7 +40522,7 @@ MonoBehaviour:
   gazeOrigin: {fileID: 561913219}
   headOrigin: {fileID: 1771961798}
   gazeDirection: {x: 0, y: 0, z: 0}
-  simulatedGaze: 1
+  simulatedGaze: 0
   k: 0.087
   highDetailThreshold: 0.5
   mediumDetailThreshold: 0.3
@@ -40790,7 +40790,7 @@ MonoBehaviour:
   gazeOrigin: {fileID: 561913219}
   headOrigin: {fileID: 1771961798}
   gazeDirection: {x: 0, y: 0, z: 0}
-  simulatedGaze: 1
+  simulatedGaze: 0
   k: 0.087
   highDetailThreshold: 0.5
   mediumDetailThreshold: 0.3
@@ -41058,7 +41058,7 @@ MonoBehaviour:
   gazeOrigin: {fileID: 561913219}
   headOrigin: {fileID: 1771961798}
   gazeDirection: {x: 0, y: 0, z: 0}
-  simulatedGaze: 1
+  simulatedGaze: 0
   k: 0.087
   highDetailThreshold: 0.5
   mediumDetailThreshold: 0.3
@@ -41326,7 +41326,7 @@ MonoBehaviour:
   gazeOrigin: {fileID: 561913219}
   headOrigin: {fileID: 1771961798}
   gazeDirection: {x: 0, y: 0, z: 0}
-  simulatedGaze: 1
+  simulatedGaze: 0
   k: 0.087
   highDetailThreshold: 0.5
   mediumDetailThreshold: 0.3
@@ -41594,7 +41594,7 @@ MonoBehaviour:
   gazeOrigin: {fileID: 561913219}
   headOrigin: {fileID: 1771961798}
   gazeDirection: {x: 0, y: 0, z: 0}
-  simulatedGaze: 1
+  simulatedGaze: 0
   k: 0.087
   highDetailThreshold: 0.5
   mediumDetailThreshold: 0.3
@@ -41862,7 +41862,7 @@ MonoBehaviour:
   gazeOrigin: {fileID: 561913219}
   headOrigin: {fileID: 1771961798}
   gazeDirection: {x: 0, y: 0, z: 0}
-  simulatedGaze: 1
+  simulatedGaze: 0
   k: 0.087
   highDetailThreshold: 0.5
   mediumDetailThreshold: 0.3
@@ -42130,7 +42130,7 @@ MonoBehaviour:
   gazeOrigin: {fileID: 561913219}
   headOrigin: {fileID: 1771961798}
   gazeDirection: {x: 0, y: 0, z: 0}
-  simulatedGaze: 1
+  simulatedGaze: 0
   k: 0.087
   highDetailThreshold: 0.5
   mediumDetailThreshold: 0.3
@@ -42609,7 +42609,7 @@ MonoBehaviour:
   gazeOrigin: {fileID: 561913219}
   headOrigin: {fileID: 1771961798}
   gazeDirection: {x: 0, y: 0, z: 0}
-  simulatedGaze: 1
+  simulatedGaze: 0
   k: 0.087
   highDetailThreshold: 0.5
   mediumDetailThreshold: 0.3
@@ -42877,7 +42877,7 @@ MonoBehaviour:
   gazeOrigin: {fileID: 561913219}
   headOrigin: {fileID: 1771961798}
   gazeDirection: {x: 0, y: 0, z: 0}
-  simulatedGaze: 1
+  simulatedGaze: 0
   k: 0.087
   highDetailThreshold: 0.5
   mediumDetailThreshold: 0.3
@@ -43145,7 +43145,7 @@ MonoBehaviour:
   gazeOrigin: {fileID: 561913219}
   headOrigin: {fileID: 1771961798}
   gazeDirection: {x: 0, y: 0, z: 0}
-  simulatedGaze: 1
+  simulatedGaze: 0
   k: 0.087
   highDetailThreshold: 0.5
   mediumDetailThreshold: 0.3
@@ -43413,7 +43413,7 @@ MonoBehaviour:
   gazeOrigin: {fileID: 561913219}
   headOrigin: {fileID: 1771961798}
   gazeDirection: {x: 0, y: 0, z: 0}
-  simulatedGaze: 1
+  simulatedGaze: 0
   k: 0.087
   highDetailThreshold: 0.5
   mediumDetailThreshold: 0.3
@@ -43681,7 +43681,7 @@ MonoBehaviour:
   gazeOrigin: {fileID: 561913219}
   headOrigin: {fileID: 1771961798}
   gazeDirection: {x: 0, y: 0, z: 0}
-  simulatedGaze: 1
+  simulatedGaze: 0
   k: 0.087
   highDetailThreshold: 0.5
   mediumDetailThreshold: 0.3
@@ -43949,7 +43949,7 @@ MonoBehaviour:
   gazeOrigin: {fileID: 561913219}
   headOrigin: {fileID: 1771961798}
   gazeDirection: {x: 0, y: 0, z: 0}
-  simulatedGaze: 1
+  simulatedGaze: 0
   k: 0.087
   highDetailThreshold: 0.5
   mediumDetailThreshold: 0.3
@@ -44266,7 +44266,7 @@ MonoBehaviour:
   gazeOrigin: {fileID: 561913219}
   headOrigin: {fileID: 1771961798}
   gazeDirection: {x: 0, y: 0, z: 0}
-  simulatedGaze: 1
+  simulatedGaze: 0
   k: 0.087
   highDetailThreshold: 0.5
   mediumDetailThreshold: 0.3
@@ -44534,7 +44534,7 @@ MonoBehaviour:
   gazeOrigin: {fileID: 561913219}
   headOrigin: {fileID: 1771961798}
   gazeDirection: {x: 0, y: 0, z: 0}
-  simulatedGaze: 1
+  simulatedGaze: 0
   k: 0.087
   highDetailThreshold: 0.5
   mediumDetailThreshold: 0.3
@@ -44802,7 +44802,7 @@ MonoBehaviour:
   gazeOrigin: {fileID: 561913219}
   headOrigin: {fileID: 1771961798}
   gazeDirection: {x: 0, y: 0, z: 0}
-  simulatedGaze: 1
+  simulatedGaze: 0
   k: 0.087
   highDetailThreshold: 0.5
   mediumDetailThreshold: 0.3
@@ -45070,7 +45070,7 @@ MonoBehaviour:
   gazeOrigin: {fileID: 561913219}
   headOrigin: {fileID: 1771961798}
   gazeDirection: {x: 0, y: 0, z: 0}
-  simulatedGaze: 1
+  simulatedGaze: 0
   k: 0.087
   highDetailThreshold: 0.5
   mediumDetailThreshold: 0.3
@@ -45338,7 +45338,7 @@ MonoBehaviour:
   gazeOrigin: {fileID: 561913219}
   headOrigin: {fileID: 1771961798}
   gazeDirection: {x: 0, y: 0, z: 0}
-  simulatedGaze: 1
+  simulatedGaze: 0
   k: 0.087
   highDetailThreshold: 0.5
   mediumDetailThreshold: 0.3
@@ -45606,7 +45606,7 @@ MonoBehaviour:
   gazeOrigin: {fileID: 561913219}
   headOrigin: {fileID: 1771961798}
   gazeDirection: {x: 0, y: 0, z: 0}
-  simulatedGaze: 1
+  simulatedGaze: 0
   k: 0.087
   highDetailThreshold: 0.5
   mediumDetailThreshold: 0.3
@@ -45874,7 +45874,7 @@ MonoBehaviour:
   gazeOrigin: {fileID: 561913219}
   headOrigin: {fileID: 1771961798}
   gazeDirection: {x: 0, y: 0, z: 0}
-  simulatedGaze: 1
+  simulatedGaze: 0
   k: 0.087
   highDetailThreshold: 0.5
   mediumDetailThreshold: 0.3
@@ -46142,7 +46142,7 @@ MonoBehaviour:
   gazeOrigin: {fileID: 561913219}
   headOrigin: {fileID: 1771961798}
   gazeDirection: {x: 0, y: 0, z: 0}
-  simulatedGaze: 1
+  simulatedGaze: 0
   k: 0.087
   highDetailThreshold: 0.5
   mediumDetailThreshold: 0.3
@@ -46410,7 +46410,7 @@ MonoBehaviour:
   gazeOrigin: {fileID: 561913219}
   headOrigin: {fileID: 1771961798}
   gazeDirection: {x: 0, y: 0, z: 0}
-  simulatedGaze: 1
+  simulatedGaze: 0
   k: 0.087
   highDetailThreshold: 0.5
   mediumDetailThreshold: 0.3
@@ -46678,7 +46678,7 @@ MonoBehaviour:
   gazeOrigin: {fileID: 561913219}
   headOrigin: {fileID: 1771961798}
   gazeDirection: {x: 0, y: 0, z: 0}
-  simulatedGaze: 1
+  simulatedGaze: 0
   k: 0.087
   highDetailThreshold: 0.5
   mediumDetailThreshold: 0.3
@@ -46946,7 +46946,7 @@ MonoBehaviour:
   gazeOrigin: {fileID: 561913219}
   headOrigin: {fileID: 1771961798}
   gazeDirection: {x: 0, y: 0, z: 0}
-  simulatedGaze: 1
+  simulatedGaze: 0
   k: 0.087
   highDetailThreshold: 0.5
   mediumDetailThreshold: 0.3
@@ -47214,7 +47214,7 @@ MonoBehaviour:
   gazeOrigin: {fileID: 561913219}
   headOrigin: {fileID: 1771961798}
   gazeDirection: {x: 0, y: 0, z: 0}
-  simulatedGaze: 1
+  simulatedGaze: 0
   k: 0.087
   highDetailThreshold: 0.5
   mediumDetailThreshold: 0.3
@@ -47482,7 +47482,7 @@ MonoBehaviour:
   gazeOrigin: {fileID: 561913219}
   headOrigin: {fileID: 1771961798}
   gazeDirection: {x: 0, y: 0, z: 0}
-  simulatedGaze: 1
+  simulatedGaze: 0
   k: 0.087
   highDetailThreshold: 0.5
   mediumDetailThreshold: 0.3
@@ -47750,7 +47750,7 @@ MonoBehaviour:
   gazeOrigin: {fileID: 561913219}
   headOrigin: {fileID: 1771961798}
   gazeDirection: {x: 0, y: 0, z: 0}
-  simulatedGaze: 1
+  simulatedGaze: 0
   k: 0.087
   highDetailThreshold: 0.5
   mediumDetailThreshold: 0.3
@@ -48105,7 +48105,7 @@ MonoBehaviour:
   gazeOrigin: {fileID: 561913219}
   headOrigin: {fileID: 1771961798}
   gazeDirection: {x: 0, y: 0, z: 0}
-  simulatedGaze: 1
+  simulatedGaze: 0
   k: 0.087
   highDetailThreshold: 0.5
   mediumDetailThreshold: 0.3
@@ -48373,7 +48373,7 @@ MonoBehaviour:
   gazeOrigin: {fileID: 561913219}
   headOrigin: {fileID: 1771961798}
   gazeDirection: {x: 0, y: 0, z: 0}
-  simulatedGaze: 1
+  simulatedGaze: 0
   k: 0.087
   highDetailThreshold: 0.5
   mediumDetailThreshold: 0.3
@@ -48641,7 +48641,7 @@ MonoBehaviour:
   gazeOrigin: {fileID: 561913219}
   headOrigin: {fileID: 1771961798}
   gazeDirection: {x: 0, y: 0, z: 0}
-  simulatedGaze: 1
+  simulatedGaze: 0
   k: 0.087
   highDetailThreshold: 0.5
   mediumDetailThreshold: 0.3
@@ -48943,7 +48943,7 @@ MonoBehaviour:
   gazeOrigin: {fileID: 561913219}
   headOrigin: {fileID: 1771961798}
   gazeDirection: {x: 0, y: 0, z: 0}
-  simulatedGaze: 1
+  simulatedGaze: 0
   k: 0.087
   highDetailThreshold: 0.5
   mediumDetailThreshold: 0.3
@@ -49211,7 +49211,7 @@ MonoBehaviour:
   gazeOrigin: {fileID: 561913219}
   headOrigin: {fileID: 1771961798}
   gazeDirection: {x: 0, y: 0, z: 0}
-  simulatedGaze: 1
+  simulatedGaze: 0
   k: 0.087
   highDetailThreshold: 0.5
   mediumDetailThreshold: 0.3
@@ -49479,7 +49479,7 @@ MonoBehaviour:
   gazeOrigin: {fileID: 561913219}
   headOrigin: {fileID: 1771961798}
   gazeDirection: {x: 0, y: 0, z: 0}
-  simulatedGaze: 1
+  simulatedGaze: 0
   k: 0.087
   highDetailThreshold: 0.5
   mediumDetailThreshold: 0.3
